@@ -1,0 +1,18 @@
+SITE INSTITUCIONAL — 64.700.411 LORENA FAIAN LAMBERTI
+
+Páginas HTML independentes:
+- index.html — Página inicial
+- sobre.html — Sobre Nós
+- atividade.html — Nossa atividade
+- localizacao.html — Endereço e mapa
+- contato.html — Central de atendimento
+- privacidade.html — Política de Privacidade
+- cookies.html — Política de Cookies
+- termos.html — Termos de Uso
+- dados.html — Tratamento de Dados Pessoais
+
+Todas as páginas possuem o mesmo rodapé com links para os documentos e seções individuais.
+Mantenha a pasta css e todos os arquivos HTML na mesma estrutura ao publicar.
+Bootstrap, Bootstrap Icons e Google Fonts são carregados por CDN.
+
+Atenção: os textos legais são modelos iniciais. Revise-os conforme as práticas reais da empresa, hospedagem, serviços e ferramentas instaladas. O conteúdo não garante aprovação no Google Ads.
